@@ -48,6 +48,7 @@ Prefer single line statements. Ternary operators can be used if it increases rea
 ### General Conventions
 
 - Prefer SCSS over pure CSS
+- Always uses `kebab-case`, never `camelCase` for class/id names
 - Override Bootstrap variables
 - Use Bootstrap utility classes wherever possible
 - Use `@use` over `@import` wherever possible
