@@ -12,7 +12,7 @@ Since we use Bootstrap/Bootscore as a starter for many of our themes and we oper
 
 ### The Ternary Operator
 
-[Read more about the ternary operator.](/blog/guides/ternary-operator)
+[Read more about the ternary operator.](https://github.com/choctaw-nation/cno-wiki/wiki/The-Ternary-Operator)
 
 
 ---
