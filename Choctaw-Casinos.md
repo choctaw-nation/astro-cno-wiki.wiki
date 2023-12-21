@@ -1,3 +1,7 @@
+## How Click Here Labs handles ACF Fields
+
+>On this site, ACF creates a json file that can be pushed and pulled through the environments via our github repository. Our process is to 1.) update ACF fields locally, 2.) commit, push to environment, 3.) sync fields in ACF on environment. So all ACF fields are managed in our codebase. &mdash; Jason Mallot
+
 
 ## Editing the Countdown Color Scheme
 ![Screenshot 2023-12-20 at 9 42 04 AM](https://github.com/choctaw-nation/cno-wiki/assets/16909402/fccfe7d7-5b27-478a-9a68-1ab4a39ae6c4)
