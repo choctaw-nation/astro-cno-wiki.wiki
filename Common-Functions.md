@@ -110,7 +110,7 @@ function preload_for_css($html, $handle, $href, $media) {
 ```
 ---
 
-# Redirect Single Pages of CPT
+# Redirect Single Pages of CPT to Archive
 
 Replace `custom_post_type` with the one to redirect.
 ```php
